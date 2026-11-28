@@ -2,8 +2,8 @@
   "schema": 1,
   "courseId": 2078,
   "repository": "LearningOS/2026a-arceos-Alayfolk64",
-  "commit": "2e8c1682a7f9129aa81340161e8b054337249e64",
-  "score": 600,
+  "commit": "4657eb00994559fbb0afec4d4515c48700a85b7c",
+  "score": 500,
   "totalScore": 600,
   "exercises": [
     {
@@ -44,15 +44,15 @@
     {
       "name": "simple_hv",
       "max": 100,
-      "score": 100,
-      "status": "pass",
+      "score": 0,
+      "status": "fail",
       "exitCode": 0
     }
   ],
   "student": "Alayfolk64",
-  "runId": "42499257700",
+  "runId": "46098693095",
   "runAttempt": "1",
   "upload": {
-    "status": "accepted"
+    "status": "pending"
   }
 }
